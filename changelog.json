@@ -1,0 +1,24 @@
+{
+  "versions": [
+    {
+      "version": "1.0.1",
+      "date": "Dec 22, 2026",
+      "sections": [
+        {
+          "title": "Added",
+          "items": [
+            "Testando",
+            "Testei"
+          ]
+        },
+        {
+          "title": "Fixed",
+          "items": [
+            "Detestei",
+            "Destestei"
+          ]
+        }
+      ]
+    }
+  ]
+}
