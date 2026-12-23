@@ -1,0 +1,10 @@
+{
+  "tag_name": "4.2.3",
+  "body": "## Fraudstrap v4.2.3 (Dec 22, 2026)\n\n### Added\n- Testando\n- Testei\n\n### Fixed\n- Detestei\n- Destestei\n",
+  "assets": [
+    {
+      "name": "Fraudstrap.exe",
+      "browser_download_url": "https://github.com/silvaznzn/updater/releases/download/4.2.3/Fraudstrap.exe"
+    }
+  ]
+}
