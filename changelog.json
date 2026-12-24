@@ -1,6 +1,27 @@
 {
   "versions": [
     {
+      "version": "4.2.5",
+      "date": "Dec 24, 2026",
+      "sections": [
+        {
+          "title": "Adicionado",
+          "items": [
+            "Dual Macro Keybind - O keypresser clica com as duas teclas do teclado permitidas",
+            "Account Switcher - As contas podem ser abertas diretas pelo strap, e tem auto-rejoin",
+            "Feliz natal pra vcs aí seus viados"
+          ]
+        },
+        {
+          "title": "Corrigido",
+          "items": [
+            "Fastflags não estavam aplicando corretamente",
+            "A opção de manipulação das físicas pegam normalmente também agora"
+          ]
+        }
+      ]
+    },
+    {
       "version": "4.2.4",
       "date": "Dec 23, 2026",
       "sections": [
