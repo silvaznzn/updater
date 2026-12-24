@@ -1,10 +1,10 @@
 {
-  "tag_name": "4.2.4",
-  "body": "## Fraudstrap v4.2.4 (Dec 23, 2026)\n\n### Added\n- sisi vc eh uma gostosa\n",
+  "tag_name": "4.2.5",
+  "body": "## Fraudstrap v4.2.5 (Dec 24, 2026)\n\n### Adicionado\n- Dual Macro Keybind - O keypresser clica com as duas teclas do teclado permitidas\n- Account Switcher - As contas podem ser abertas diretas pelo strap, e tem auto-rejoin\n- Feliz natal pra vcs aí seus viados\n\n### Corrigido\n- Fastflags não estavam aplicando corretamente\n- A opção de manipulação das físicas pegam normalmente também agora\n",
   "assets": [
     {
       "name": "Fraudstrap.exe",
-      "browser_download_url": "https://github.com/silvaznzn/updater/releases/download/4.2.4/Fraudstrap.exe"
+      "browser_download_url": "https://github.com/silvaznzn/updater/releases/download/4.2.5/Fraudstrap.exe"
     }
   ]
 }
