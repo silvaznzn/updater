@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "4.2.6",
+      "date": "Dec 24, 2026",
+      "sections": [
+        {
+          "title": "Added",
+          "items": [
+            "Correção de bugs menores",
+            "Feliz natal de novo aí"
+          ]
+        }
+      ]
+    },
+    {
       "version": "4.2.5",
       "date": "Dec 24, 2026",
       "sections": [
