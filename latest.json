@@ -1,10 +1,10 @@
 {
-  "tag_name": "4.2.6",
-  "body": "## Fraudstrap v4.2.6 (Dec 24, 2026)\n\n### Added\n- Correção de bugs menores\n- Feliz natal de novo aí\n",
+  "tag_name": "4.2.7",
+  "body": "## Fraudstrap v4.2.7 (Dec 29, 2026)\n\n### Added\n- Não lembro tudo oq coloquei mas foi umas coisas envolvendo a parte de multiaccount, arrumei bug e agora da pra desinjetar flag e injetar manualmente pelo menu do macro\n",
   "assets": [
     {
       "name": "Fraudstrap.exe",
-      "browser_download_url": "https://github.com/silvaznzn/updater/releases/download/4.2.6/Fraudstrap.exe"
+      "browser_download_url": "https://github.com/silvaznzn/updater/releases/download/4.2.7/Fraudstrap.exe"
     }
   ]
 }
