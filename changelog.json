@@ -1,6 +1,18 @@
 {
   "versions": [
     {
+      "version": "4.2.7",
+      "date": "Dec 29, 2026",
+      "sections": [
+        {
+          "title": "Added",
+          "items": [
+            "Não lembro tudo oq coloquei mas foi umas coisas envolvendo a parte de multiaccount, arrumei bug e agora da pra desinjetar flag e injetar manualmente pelo menu do macro"
+          ]
+        }
+      ]
+    },
+    {
       "version": "4.2.6",
       "date": "Dec 24, 2026",
       "sections": [
