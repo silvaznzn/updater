@@ -1,6 +1,18 @@
 {
   "versions": [
     {
+      "version": "4.2.8",
+      "date": "Dec 29, 2026",
+      "sections": [
+        {
+          "title": "Added",
+          "items": [
+            "Corrigido bug nas inicializações de versões diferentes do ROBLOX quando se faz uso da opção de Multi-Account."
+          ]
+        }
+      ]
+    },
+    {
       "version": "4.2.7",
       "date": "Dec 29, 2026",
       "sections": [
