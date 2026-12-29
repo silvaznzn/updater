@@ -1,10 +1,10 @@
 {
-  "tag_name": "4.2.7",
-  "body": "## Fraudstrap v4.2.7 (Dec 29, 2026)\n\n### Added\n- Não lembro tudo oq coloquei mas foi umas coisas envolvendo a parte de multiaccount, arrumei bug e agora da pra desinjetar flag e injetar manualmente pelo menu do macro\n",
+  "tag_name": "4.2.8",
+  "body": "## Fraudstrap v4.2.8 (Dec 29, 2026)\n\n### Added\n- Corrigido bug nas inicializações de versões diferentes do ROBLOX quando se faz uso da opção de Multi-Account.\n",
   "assets": [
     {
       "name": "Fraudstrap.exe",
-      "browser_download_url": "https://github.com/silvaznzn/updater/releases/download/4.2.7/Fraudstrap.exe"
+      "browser_download_url": "https://github.com/silvaznzn/updater/releases/download/4.2.8/Fraudstrap.exe"
     }
   ]
 }
